@@ -1,6 +1,6 @@
 module github.com/hultan/softinvoice
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/davecgh/go-spew v1.1.1
@@ -8,7 +8,7 @@ require (
 	github.com/gotk3/gotk3 v0.6.1
 	github.com/hultan/softteam v1.3.1
 	github.com/jung-kurt/gofpdf v1.16.2
-	golang.org/x/text v0.7.0
+	golang.org/x/text v0.39.0
 	gorm.io/driver/mysql v1.4.7
 	gorm.io/gorm v1.23.8
 )
